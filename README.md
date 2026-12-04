@@ -38,15 +38,10 @@ log.info("ready")
 
 Set `LOG_LEVEL=DEBUG` in the environment to override the default level.
 
-> **Status:** not implemented yet. The API above is the target. See [docs/implementation-guide.md](docs/implementation-guide.md).
-
 ## How it works
 
-`setup_logging()` builds a `logging.config.dictConfig` dictionary, with a `RichHandler` for the console and a `RotatingFileHandler` for the optional file, and applies it to the root logger. Library code never calls it. Only applications do. See [docs/design-notes.md](docs/design-notes.md).
+`setup_logging()` builds a `logging.config.dictConfig` dictionary, with a `RichHandler` for the console and a `RotatingFileHandler` for the optional file, and applies it to the root logger. Library code never calls it. Only applications do.
 
-## Project status
-
-Started 2026-12-04. Status: 🌱 early.
 
 ## AI assistance
 
